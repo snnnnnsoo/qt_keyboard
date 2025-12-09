@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/grustnii-smail.png</file>
+        <file>img/suicidal.gif</file>
+    </qresource>
+</RCC>
