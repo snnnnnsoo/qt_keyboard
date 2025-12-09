@@ -1,0 +1,37 @@
+# Minimal .gitignore for Qt/C++ Project
+build*/
+build_*/
+cmake-build-*/
+ninja-build/
+build_ninja/
+Debug/
+Release/
+xcode-build/
+*.xcodeproj/
+
+# Qt
+*.pro.user
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile
+*.app
+
+# C++ compiled
+*.o
+*.obj
+*.exe
+*.so
+*.dylib
+*.dll
+*.lib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
